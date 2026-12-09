@@ -63,6 +63,7 @@ Additional documentation:
 ### Search and pagination
 - `GET /students/search/name?name=Teja`
 - `GET /students/search/department?department=CSE`
+- `GET /students/search/department/paginated?department=CSE&page=0&size=5`
 - `GET /students/paginated?page=0&size=5&sortBy=name`
 
 Check the controller source for the exact request and response formats supported by each endpoint.
